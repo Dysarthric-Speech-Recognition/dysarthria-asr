@@ -1,0 +1,20 @@
+test: 119 takes, 95 sentences, 579 words; reference = v3_vilora
+
+model                               WER          95% CI   vs ref      diff 95% CI P(better)
+v3_vilora                         25.0% [ 20.2,  29.8]
+v4_fullenc8                       35.2% [ 29.8,  40.7]   -10.2  [-15.3,  -5.0]      0.00
+v4_fullenc8_avg3                  34.5% [ 29.0,  40.1]    -9.5  [-14.9,  -4.0]      0.00
+v4_vilora_fixed                   24.4% [ 19.2,  29.3]    +0.7  [ -2.2,  +3.8]      0.67
+v4_vilora_fixed_avg3              23.5% [ 18.5,  28.5]    +1.6  [ -1.8,  +5.1]      0.80
+v4_vilora_seed1                   27.5% [ 21.6,  33.4]    -2.4  [ -6.0,  +0.9]      0.07
+v4_vilora_seed1_avg3              26.3% [ 20.6,  31.8]    -1.2  [ -4.3,  +1.9]      0.21
+
+per group (WER %):
+model                                        s1  s2 new (291+)         s2 old
+v3_vilora                                 13.8%          22.4%          31.2%
+v4_fullenc8                               20.3%          28.6%          45.1%
+v4_fullenc8_avg3                          19.5%          28.0%          44.4%
+v4_vilora_fixed                           16.3%          19.3%          30.5%
+v4_vilora_fixed_avg3                      15.4%          16.8%          30.5%
+v4_vilora_seed1                           18.7%          23.6%          33.2%
+v4_vilora_seed1_avg3                      17.1%          21.7%          32.5%

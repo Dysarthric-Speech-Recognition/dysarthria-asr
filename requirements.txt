@@ -1,0 +1,13 @@
+# Install PyTorch first, matching your CUDA version, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# Tested with torch 2.11.0+cu128, Python 3.10.
+transformers==5.8.0
+huggingface_hub
+safetensors
+sentencepiece==0.2.1
+jiwer==4.0.0
+librosa==0.11.0
+numpy==2.2.6
+sounddevice==0.5.5
+soundfile==0.13.1
+python-osc==1.10.2
